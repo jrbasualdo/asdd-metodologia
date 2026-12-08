@@ -4,6 +4,8 @@ Nuestra metodología de desarrollo guiado por especificaciones con agentes de IA
 
 **El documento va primero y el código sale de la especificación.** La metodología completa está en [METODOLOGIA.md](METODOLOGIA.md).
 
+## Con Claude Code
+
 ## Qué trae el plugin
 
 | Skill | Cuándo se usa |
