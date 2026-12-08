@@ -1,6 +1,6 @@
 # ASDD
 
-Nuestra metodología de desarrollo guiado por especificaciones con agentes de IA, empaquetada como plugin de Claude Code.
+Nuestra metodología de desarrollo guiado por especificaciones con agentes de IA, empaquetada como plugin de Claude Code, y como configurar para VSC + GitHub Copilot
 
 **El documento va primero y el código sale de la especificación.** La metodología completa está en [METODOLOGIA.md](METODOLOGIA.md).
 
