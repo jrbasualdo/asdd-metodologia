@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "ASDD: metodología propia de desarrollo guiado por especificaciones, con agentes de IA.",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "plugins": [
     {
       "name": "asdd",
       "source": "./plugins/asdd",
       "description": "Metodología ASDD: análisis, especificación, diseño y tareas antes del código; revisión contra la especificación y verificación con evidencia.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     }
   ]
 }

@@ -44,7 +44,7 @@ La wiki es conocimiento del dominio, no especificación: **no reemplaza a las ES
   ```
 - `estado: verificado` = cada afirmación sale de una fuente citada (con sección) o de evidencia propia. `borrador` = hay algo sin respaldar, marcado en línea con `⚠️ verificar`.
 - Cada página de tema separa tres cosas: lo que dice la fuente, **"En el proyecto:"** lo que hace el sistema (con enlace al código), y **"Diferencia fuente vs. práctica"** cuando la realidad difiere de lo escrito. Toda diferencia nueva se agrega también a [discrepancias](discrepancias.md).
-- Rigen también aquí las reglas que no se negocian del `CLAUDE.md` (secretos, datos personales, ambientes).
+- Rigen también aquí las reglas que no se negocian del `CLAUDE.md` o `AGENTS.md` (secretos, datos personales, ambientes).
 
 ## Operaciones
 

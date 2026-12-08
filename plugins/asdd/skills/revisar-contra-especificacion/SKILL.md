@@ -11,7 +11,7 @@ En ASDD la pregunta más importante no es "¿el código es bueno?" sino "¿hace 
 
 1. Identificar la tarea (T##) y su especificación en `docs/03-tareas/plan.md`.
 2. Leer la especificación (`docs/01-especificaciones/ES-NN-*.md`), sus criterios de aceptación y la parte del diseño que corresponda (`docs/02-diseno/`, incluidos los ADR de `docs/02-diseno/decisiones/`).
-3. Leer la sección "Reglas que no se negocian" del `CLAUDE.md` del proyecto y `docs/02-diseno/verificacion.md`.
+3. Leer la sección "Reglas que no se negocian" del `CLAUDE.md` o `AGENTS.md` del proyecto y `docs/02-diseno/verificacion.md`.
 4. Obtener el cambio: `git diff` (y `git status` para archivos nuevos), o el rango de commits de la tarea.
 
 ## Etapa 1: cumplimiento (bloquea)
@@ -27,7 +27,7 @@ Revisar además:
 
 - **Lo que sobra:** comportamiento que el código agrega y ningún documento pide. En ASDD eso es un hallazgo: o se saca, o primero se documenta.
 - **Lo que contradice:** una regla del código distinta de la del documento. Se corrige el que esté mal; si es el documento, se actualiza antes que el código. Si el proyecto tiene `docs/wiki/`, revisar también `discrepancias.md`: si el cambio toca un tema con una diferencia conocida entre la fuente y la práctica, debe seguir lo que vale según la evidencia. La wiki informa, pero no es especificación: manda la ES-NN.
-- **Reglas que no se negocian** del `CLAUDE.md`, y las de la sección "Para revisar un cambio" de `verificacion.md` si existe: cada una se revisa contra el diff. Romper una es un ❌ aunque todos los criterios pasen.
+- **Reglas que no se negocian** del `CLAUDE.md` o `AGENTS.md`, y las de la sección "Para revisar un cambio" de `verificacion.md` si existe: cada una se revisa contra el diff. Romper una es un ❌ aunque todos los criterios pasen.
 
 Si hay algún ❌ o una regla rota, se informa y **no se pasa a la etapa 2** hasta resolverlo.
 

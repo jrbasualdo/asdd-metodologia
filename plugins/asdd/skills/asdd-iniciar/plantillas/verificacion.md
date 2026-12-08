@@ -21,7 +21,7 @@ Cómo se demuestra que algo funciona en este proyecto. Lo usan las skills `verif
 
 ## Para revisar un cambio
 
-Reglas propias que `revisar-contra-especificacion` controla en la etapa 1, además de las "Reglas que no se negocian" del `CLAUDE.md` (por ejemplo, cómo se toman los números de una secuencia o dónde se permite usar una librería), y casos borde propios para la etapa 2.
+Reglas propias que `revisar-contra-especificacion` controla en la etapa 1, además de las "Reglas que no se negocian" del `CLAUDE.md` o `AGENTS.md` (por ejemplo, cómo se toman los números de una secuencia o dónde se permite usar una librería), y casos borde propios para la etapa 2.
 
 - (completar)
 

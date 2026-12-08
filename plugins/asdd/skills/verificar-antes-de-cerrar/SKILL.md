@@ -25,7 +25,7 @@ De `docs/02-diseno/verificacion.md` del proyecto: comandos de tipos y pruebas, e
 2. **Tipos o compilación:** el comando de `verificacion.md`. Tiene que terminar sin errores.
 3. **Pruebas:** la batería completa, no solo el archivo tocado. Anotar cuántas pasaron y si alguna se saltó.
 4. **Evidencia según lo que se tocó:** la tabla "Evidencia mínima por área" de `verificacion.md`. Por ejemplo, una pantalla se prueba en el navegador con datos de prueba y una captura; un archivo generado (PDF, XML) se genera a una carpeta temporal y se lee.
-5. **Reglas que no se negocian:** confirmar con `git diff` que el cambio no rompe ninguna de las del `CLAUDE.md`.
+5. **Reglas que no se negocian:** confirmar con `git diff` que el cambio no rompe ninguna de las del `CLAUDE.md` o `AGENTS.md`.
 6. **Documentación al día:** si el código cambió una regla, la especificación o el diseño tienen que decir lo mismo (el documento va primero). Si el proyecto tiene `docs/wiki/` y cambió lo que se sabe del dominio (un código nuevo, un comportamiento distinto de la fuente), actualizar la página que corresponda, `discrepancias.md` si aplica, y agregar una entrada en `docs/wiki/log.md`. Actualizar la fila de la tarea en `plan.md` con fecha, archivos y lo que se probó.
 
 ## Cómo informar

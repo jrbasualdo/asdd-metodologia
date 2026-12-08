@@ -48,4 +48,4 @@ Ejemplo de paso:
 - Un paso automático que llame a un servicio externo real, envíe datos o cobre algo. Si hace falta, es un paso **manual**, marcado como tal, que requiere confirmación del usuario.
 - Leer o mostrar secretos (`.env`, certificados, claves).
 - Commits automáticos: se hace commit solo cuando el usuario lo pide.
-- Lo que la sección "Reglas que no se negocian" del `CLAUDE.md` del proyecto prohíbe.
+- Lo que la sección "Reglas que no se negocian" del `CLAUDE.md` o `AGENTS.md` del proyecto prohíbe.

@@ -1,5 +1,13 @@
 # Cambios
 
+## 0.3.0 (2026-12-08)
+
+Soporte para GitHub Copilot.
+
+- README: sección "Con GitHub Copilot" (VS Code, otras superficies y uso con Claude Code a la vez).
+- `asdd-iniciar` pregunta qué agente se usa: con Copilot crea `AGENTS.md` y copia las skills a `.github/skills/`.
+- Las skills leen las reglas del `CLAUDE.md` o del `AGENTS.md`.
+
 ## 0.2.0 (2026-12-08)
 
 Lo aprendido al aplicar la metodología en un proyecto real después de la 0.1.0.

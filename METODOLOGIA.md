@@ -57,8 +57,8 @@ El método es el mismo en todos los proyectos; lo que cambia vive en el proyecto
 
 | Archivo del proyecto | Qué tiene |
 |---|---|
-| `CLAUDE.md`, sección "Metodología ASDD" | Las fases y reglas generales (la agrega `asdd-iniciar`) |
-| `CLAUDE.md`, sección "Reglas que no se negocian" | Restricciones propias que ningún cambio puede romper |
+| `CLAUDE.md` / `AGENTS.md`, sección "Metodología ASDD" | Las fases y reglas generales (la agrega `asdd-iniciar`) |
+| `CLAUDE.md` / `AGENTS.md`, sección "Reglas que no se negocian" | Restricciones propias que ningún cambio puede romper |
 | `docs/02-diseno/verificacion.md` | Comandos, evidencia mínima por área, reglas y casos borde para revisar, lo que nunca se hace para verificar, fuentes de evidencia y pistas de depuración |
 | `docs/wiki/` (opcional) | Conocimiento del dominio: temas, fuentes, discrepancias y log |
 

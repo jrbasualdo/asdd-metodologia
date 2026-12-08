@@ -31,7 +31,7 @@ Regla: **primero la causa, después el arreglo.** No se cambia código hasta pod
 1. Si el arreglo cambia una regla, **actualizar primero la especificación o el diseño** y después el código.
 2. Hacer el arreglo mínimo que hace pasar la prueba de la fase 3; correr la batería completa.
 3. Si el síntoma puede repetirse, agregarlo a "Pistas de depuración" de `verificacion.md`. Si la fuente oficial dice otra cosa que la práctica y el proyecto tiene `docs/wiki/`, registrarlo en `discrepancias.md` con una entrada en `log.md`.
-4. Si hace falta repetir una operación real (un envío, un pago, una publicación), se hace solo después de que el usuario lo confirme, y respetando las reglas del `CLAUDE.md` sobre reintentos.
+4. Si hace falta repetir una operación real (un envío, un pago, una publicación), se hace solo después de que el usuario lo confirme, y respetando las reglas del `CLAUDE.md` o `AGENTS.md` sobre reintentos.
 
 ## Qué no hacer
 

@@ -90,6 +90,27 @@ El plugin trae el método; lo propio del proyecto vive en el proyecto:
 
 Ver [CHANGELOG.md](CHANGELOG.md). Al publicar una versión nueva, subir el número en `plugins/asdd/.claude-plugin/plugin.json` y en `.claude-plugin/marketplace.json`.
 
+## Con GitHub Copilot
+
+ASDD no depende de Claude Code: las skills usan el formato `SKILL.md`, que Copilot también lee.
+
+### En VS Code (con la extensión GitHub Copilot)
+
+1. **Copiar las skills** de `plugins/asdd/skills/` a `.github/skills/` del proyecto, una carpeta por skill (`.github/skills/escribir-tarea/SKILL.md`). No renombrar las carpetas: el `name` del `SKILL.md` debe coincidir con la carpeta o VS Code no la carga.
+2. **Verificar el ajuste** `chat.useAgentSkills` (activado por defecto desde VS Code 1.109).
+3. **Crear la estructura:** en el chat, en modo agente, escribir `/asdd-iniciar` o pedir "aplicá la metodología ASDD a este proyecto" y responder que se usa GitHub Copilot. La skill crea `docs/` y la sección ASDD en `AGENTS.md`, que es el archivo de instrucciones que lee el harness Copilot de VS Code (no lee `CLAUDE.md`).
+4. **Usarlas:** escribir `/` en el chat para ver las skills (`/escribir-tarea`, `/verificar-antes-de-cerrar`…), o dejar que el agente las cargue cuando corresponde.
+
+### En otras superficies de Copilot
+
+- **GitHub.com (agente en la nube, revisión de código) y Copilot CLI:** leen `.github/skills/` y también `CLAUDE.md`.
+- **JetBrains:** soporte parcial de skills. **Eclipse y Xcode:** sin soporte.
+- **Instalar como plugin** (`copilot plugin install`) no está probado; se recomienda la copia manual.
+
+### Si el proyecto usa Claude Code y Copilot a la vez
+
+`asdd-iniciar` deja la sección ASDD en `CLAUDE.md` y en `AGENTS.md`, y las skills en `.github/skills/` (Claude Code las toma del plugin). Son copias: un cambio en una se copia a la otra.
+
 ## Licencia
 
 MIT. Ver [LICENSE](LICENSE).
